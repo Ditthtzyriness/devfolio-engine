@@ -1,0 +1,14 @@
+{
+  "name": "devfolio-engine",
+  "version": "1.0.0",
+  "description": "Modular, config-driven open-source developer portfolio template with an interactive web terminal, live GitHub API sync, and multi-language build validation.",
+  "main": "src/js/main.js",
+  "types": "src/ts/portfolio.types.ts",
+  "scripts": {
+    "validate": "python3 tools/validate_config.py",
+    "deploy:prep": "bash scripts/build-check.sh"
+  },
+  "keywords": ["portfolio", "developer-portfolio", "open-source", "template", "javascript", "typescript", "terminal-ui"],
+  "author": "Leonardo Ditthtzyriness",
+  "license": "MIT"
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevFolio Engine — Developer Portfolio</title>
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">&lt;<span id="brandHandle">dev</span> /&gt;</a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#github">Live GitHub</a>
+        <button id="themeToggle" class="filter-btn">☀️ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="status-pill"><span class="dot"></span><span id="heroStatus">Available</span></div>
+      <h1 id="heroName">Developer Name</h1>
+      <p class="role" id="heroRole">Software Engineer</p>
+      <p class="bio" id="heroBio"></p>
+      <div class="btn-group" id="heroSocials"></div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-sub">Filter projects by technology stack or explore source repositories.</p>
+      <div class="filter-bar" id="filterBar"></div>
+      <div class="grid-cards" id="projectsGrid"></div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Stack</h2>
+      <p class="section-sub">Core programming languages, runtimes, and engineering tools.</p>
+      <div class="grid-cards" id="skillsGrid"></div>
+    </section>
+
+    <section id="terminal">
+      <h2 class="section-title">Interactive Developer Terminal</h2>
+      <p class="section-sub">Run commands like <code>help</code>, <code>whoami</code>, <code>skills</code>, or <code>projects</code>.</p>
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span class="win-dot red"></span>
+          <span class="win-dot yellow"></span>
+          <span class="win-dot green"></span>
+          <span>bash — devfolio-shell</span>
+        </div>
+        <div class="terminal-body" id="terminalOutput"></div>
+        <div class="term-input-row">
+          <span class="term-prompt">$</span>
+          <input type="text" id="terminalInput" class="term-input" placeholder="Type 'help' and press Enter..." autocomplete="off" />
+        </div>
+      </div>
+    </section>
+
+    <section id="github">
+      <h2 class="section-title">Latest GitHub Activity</h2>
+      <p class="section-sub">Automatically synced from the public GitHub REST API.</p>
+      <div class="grid-cards" id="githubLiveGrid"></div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p id="footerCopy"></p>
+  </footer>
+
+  <script src="src/data/profile.config.js"></script>
+  <script src="src/js/github-sync.js"></script>
+  <script src="src/js/terminal.js"></script>
+  <script src="src/js/main.js"></script>
+</body>
+</html>
